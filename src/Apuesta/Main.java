@@ -13,7 +13,7 @@ public class Main {
 
         laApuesta = new Apuesta(1000, 4, 2);
         try {
-            System.out.println("Apostando...");
+            System.out.println("Apostando....");
             laApuesta.apostar(25);
         } catch (Exception e) {
             System.out.println("Fallo al realizar la Apuesta");
